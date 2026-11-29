@@ -456,7 +456,7 @@ GameObject:
   m_Component:
   - component: {fileID: 260788348}
   m_Layer: 0
-  m_Name: CameraHolder
+  m_Name: DrawViewPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -470,12 +470,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 260788347}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.21377, y: 0.33394, z: -0.02383}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.022, y: 0.023, z: -1.361}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1947129593}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &330585543
 GameObject:
@@ -1040,7 +1040,7 @@ Transform:
   m_GameObject: {fileID: 958025877}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 21.82, y: 4.14, z: -6.85}
+  m_LocalPosition: {x: -0.3, y: 1.45, z: -8.18}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1128,7 +1128,7 @@ MonoBehaviour:
   point: {fileID: 1421998460}
   material: {fileID: 2100000, guid: 257625a2a7a832b41a56be29368a9f47, type: 2}
   generatedTexture: {fileID: 0}
-  canvasCollider: {fileID: 0}
+  canvasCollider: {fileID: 1603829130}
 --- !u!1 &1077785898
 GameObject:
   m_ObjectHideFlags: 0
@@ -2033,6 +2033,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1947129593}
+  - component: {fileID: 1947129594}
   m_Layer: 0
   m_Name: Parent
   m_TagString: Untagged
@@ -2049,16 +2050,36 @@ Transform:
   m_GameObject: {fileID: 1947129592}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 24.57, y: 5.61, z: -0.23}
+  m_LocalPosition: {x: -0.36, y: 1.122, z: -3.053}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 260788348}
   - {fileID: 1603829129}
   - {fileID: 179166932}
   - {fileID: 2134702352}
   - {fileID: 257276809}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1947129594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1947129592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 804413c9fa8d45649b2b37f51bee1716, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DrawingStation
+  zone: {fileID: 2134702353}
+  draw: {fileID: 1047366848}
+  playerMovement: {fileID: 958025883}
+  mouseLook: {fileID: 958025884}
+  playerRenderer: {fileID: 958025880}
+  playerCamera: {fileID: 330585546}
+  viewPoint: {fileID: 260788348}
 --- !u!1 &2134702351
 GameObject:
   m_ObjectHideFlags: 0
@@ -2137,5 +2158,4 @@ SceneRoots:
   - {fileID: 958025882}
   - {fileID: 729023259}
   - {fileID: 242526073}
-  - {fileID: 260788348}
   - {fileID: 1657781123}

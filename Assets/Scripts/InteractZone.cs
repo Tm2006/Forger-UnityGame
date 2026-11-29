@@ -10,7 +10,7 @@ public class InteractZone : MonoBehaviour
     {
         SetPromptVisible(false);
     }
-    private void SetPromptVisible(bool visible)
+    public void SetPromptVisible(bool visible)
     {
         if (interactPrompt != null)
         {
