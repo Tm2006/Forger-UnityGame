@@ -4,8 +4,8 @@ using UnityEngine.InputSystem;
 public class Draw : MonoBehaviour
 {
     public Camera cam;
-    public int totalXpixels = 1024;
-    public int totalYpixels = 512;
+    [SerializeField] private int totalXpixels = 1024;
+    [SerializeField] private int totalYpixels = 512;
     public int brushSize = 4;
     public Color BrushColor = Color.black;
 
@@ -31,6 +31,12 @@ public class Draw : MonoBehaviour
     float xMult;
     float yMult;
     public Collider canvasCollider;
+
+    public int Width => totalXpixels;
+    public int Height => totalYpixels;
+
+
+
 
 
     private void Awake()
@@ -129,6 +135,16 @@ public class Draw : MonoBehaviour
             colorMap[i] = Color.white;
         }
         SetTexture();
+    }
+    public Color[] GetPixels()
+    {
+        return(Color[])colorMap.Clone();
+    }
+
+    public void Clear()
+    {
+        pressedLastFrame = false;
+        ResetColor();
     }
 }
 

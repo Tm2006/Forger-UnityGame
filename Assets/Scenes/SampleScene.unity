@@ -1121,7 +1121,7 @@ MonoBehaviour:
   totalXpixels: 1024
   totalYpixels: 512
   brushSize: 26
-  BrushColor: {r: 0, g: 0, b: 0, a: 0}
+  BrushColor: {r: 0, g: 0, b: 0, a: 1}
   useInterpolation: 1
   topLeftCorner: {fileID: 1077785899}
   bottomRightCorner: {fileID: 1406399408}

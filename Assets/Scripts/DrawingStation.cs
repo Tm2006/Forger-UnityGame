@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class DrawingStation : MonoBehaviour
 {
@@ -43,6 +44,9 @@ public class DrawingStation : MonoBehaviour
 
     void Update()
     {
+        if (isDrawing && Keyboard.current.rKey.wasPressedThisFrame)
+            draw.Clear();
+
         if (!input.Player.Interact.WasPressedThisFrame())
             return;
 
