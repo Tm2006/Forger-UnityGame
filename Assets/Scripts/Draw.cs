@@ -7,7 +7,7 @@ public class Draw : MonoBehaviour
     public int totalXpixels = 1024;
     public int totalYpixels = 512;
     public int brushSize = 4;
-    public Color BrushColor;
+    public Color BrushColor = Color.black;
 
     public bool useInterpolation = true;
 
